@@ -4,9 +4,11 @@ A comprehensive data science project focused on predicting residential property 
 
 ## Visualizations
 ![Price vs Sqft](regplot.png)
+
 *Figure 1: Correlation between living area square footage and house price.*
 
 ![Waterfront vs Price](boxplot.png)
+
 *Figure 2: Distribution of house prices based on waterfront view availability.*
 
 ## Features
